@@ -1,0 +1,8 @@
+n1=int(input('Digite um número:'))
+n2=float(input('digite um número decimal :'))
+texto=str(input('digite um texto:'))
+boo=bool(input('Digite um valor:'))
+print(n1)
+print(n2)
+print(texto)
+print(boo)
